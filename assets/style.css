@@ -140,6 +140,8 @@ details{margin:16px 0}summary{cursor:pointer;font-weight:700}
 .bxs .tw,.tw:has(.roster),.tw:has(.sched),.tw:has(.glog){max-width:760px}
 .cols2 .tw:has(.sched){max-width:none}
 .divs.full{grid-template-columns:repeat(auto-fit,minmax(min(100%,780px),1fr))}
+/* East/West pairs: the markup lists East first (so it's on top when stacked); side by side, West sits left and East right */
+.divs.ew,.charts.ew{direction:rtl}.divs.ew>*,.charts.ew>*{direction:ltr}
 /* ===== v2: team colours, bigger logos, sorting, charts, transactions ===== */
 .lg{width:30px;height:30px;margin-right:7px}
 .cards .lg{width:34px;height:34px}
@@ -762,3 +764,5 @@ details.pbph.scored>summary b{color:var(--red)}
 .gotdk{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
 .gotdbox{font-size:.9rem}
 .bxrow .bxl{display:inline}
+/* Team Report series list (teamreports.py) */
+.trlist{margin:.4em 0 1em 1.2em;padding:0}.trlist li{margin:.3em 0}
