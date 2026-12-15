@@ -766,3 +766,5 @@ details.pbph.scored>summary b{color:var(--red)}
 .bxrow .bxl{display:inline}
 /* Team Report series list (teamreports.py) */
 .trlist{margin:.4em 0 1em 1.2em;padding:0}.trlist li{margin:.3em 0}
+/* News page: Every story list (build.py every_story_list) */
+.evf{margin:4px 0}.evf a{cursor:pointer}.evl td:first-child{white-space:nowrap}.evl td:nth-child(4){min-width:16em}.evl td:nth-child(5){color:var(--muted);font-size:.85rem}
